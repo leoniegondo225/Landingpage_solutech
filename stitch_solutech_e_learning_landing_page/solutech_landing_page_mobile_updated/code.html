@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Solutech E-Learning | Mobile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#434655",
+                    "vibrant-purple": "#A855F7",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#d0d9ff",
+                    "solutech-deep": "#003AAA",
+                    "surface-container": "#ebedff",
+                    "secondary-container": "#8a4cfc",
+                    "surface-tint": "#0053db",
+                    "inverse-on-surface": "#eff0ff",
+                    "surface": "#faf8ff",
+                    "inverse-primary": "#b4c5ff",
+                    "on-secondary-fixed": "#25005a",
+                    "secondary-fixed": "#eaddff",
+                    "on-primary-container": "#ced8ff",
+                    "on-tertiary-fixed": "#001d35",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#fffbff",
+                    "primary-fixed": "#dbe1ff",
+                    "tertiary-fixed": "#d0e4ff",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#9ccaff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#00174c",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "outline-variant": "#c3c6d7",
+                    "on-tertiary-container": "#c0dcff",
+                    "error": "#ba1a1a",
+                    "gradient-start": "#0053DB",
+                    "primary": "#003ea8",
+                    "surface-container-highest": "#dbe1ff",
+                    "on-tertiary-fixed-variant": "#03497a",
+                    "gradient-end": "#A855F7",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "background": "#faf8ff",
+                    "surface-container-low": "#f2f3ff",
+                    "surface-bright": "#faf8ff",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "primary-container": "#0053db",
+                    "surface-container-high": "#e3e7ff",
+                    "surface-soft": "#F8FAFC",
+                    "secondary-fixed-dim": "#d2bbff",
+                    "outline": "#737686",
+                    "secondary": "#712ae2",
+                    "on-primary-fixed": "#00174b",
+                    "tertiary": "#044a7b",
+                    "on-secondary-fixed-variant": "#5a00c6",
+                    "on-surface": "#00174c",
+                    "inverse-surface": "#132c6b",
+                    "surface-variant": "#dbe1ff",
+                    "tertiary-container": "#2b6294"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "stack-sm": "8px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "section-padding": "80px",
+                    "stack-lg": "32px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #0053DB 0%, #A855F7 100%);
+        }
+        .soft-blue-shadow {
+            box-shadow: 0 10px 30px -10px rgba(0, 83, 219, 0.15);
+        }
+        .active-tab {
+            border-bottom: 2px solid #003ea8;
+            color: #003ea8;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-open .accordion-content {
+            max-height: 200px;
+        }
+        .accordion-open .chevron-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Navigation (Mobile Version) -->
+<header class="sticky top-0 w-full z-50 bg-surface/70 backdrop-blur-xl border-b border-outline-variant/10 shadow-sm">
+<div class="flex justify-between items-center w-full px-margin-mobile py-4 max-w-container-max mx-auto">
+<span class="text-headline-md font-headline-md font-extrabold text-solutech-deep">Solutech</span>
+<div class="flex items-center gap-3">
+<button class="bg-primary text-white px-4 py-2 rounded-full font-label-md transition-transform active:scale-95 shadow-lg">Free Trial</button>
+<button class="text-on-surface-variant flex items-center justify-center p-2 rounded-full active:bg-surface-container">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-12 pb-20 px-margin-mobile">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-gradient-to-tr from-primary/10 to-vibrant-purple/10 rounded-full blur-[100px] -z-10"></div>
+<div class="max-w-md mx-auto text-center space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/10 border border-secondary-container/20 text-secondary text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+                    L'avenir de l'apprentissage
+                </div>
+<h1 class="text-headline-lg-mobile font-headline-lg-mobile text-on-surface tracking-tight">
+                    Apprenez. Évoluez. <br/>
+<span class="text-transparent bg-clip-text brand-gradient">Réussissez.</span>
+</h1>
+<p class="text-body-md text-on-surface-variant leading-relaxed">
+                    Accédez à des formations de classe mondiale conçues pour propulser votre carrière. Rejoignez une communauté de 50,000+ apprenants.
+                </p>
+<div class="flex flex-col gap-3 pt-4">
+<button class="brand-gradient text-white font-label-md py-4 rounded-full shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                        Commencer maintenant
+                    </button>
+<button class="bg-surface border-1.5 border-primary/20 text-primary font-label-md py-4 rounded-full active:bg-surface-container transition-colors">
+                        Explorer les cours
+                    </button>
+</div>
+</div>
+<!-- Hero Image Mockup -->
+<div class="mt-12 relative">
+<div class="glass-card p-2 rounded-[2rem] border border-white/40 soft-blue-shadow overflow-hidden">
+<img class="w-full aspect-square object-cover rounded-[1.5rem]" data-alt="A futuristic e-learning dashboard interface shown on a high-end tablet, featuring vibrant blue and purple data visualizations, minimalist course progress bars, and high-resolution professional photography of instructors. The lighting is soft and airy, matching a premium light-mode aesthetic with glassmorphism effects and deep blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtWdUyrAqw0jUhFtY-dt9-0o78QQujbECfWTXGHiMd0fYd7DoXdJ-4SMpYYPo2TWsKz89D9rsfNGxj3h4YfhwBajQyYtsPEkyzGJABvbhWxLmke0F3GXmKCHtXvh-MG_Yq3v-cpbD6xwEBrIWDemtO7ZgX8vZ1hRcjPb6npgk-w7HpjrOkZvF9Sq0mbIU_AodrMST-nG9sjFnD7DN15H1w3pzYIq12sPd6LhNCy-l1m-1tWkP7ZZ0K7Q"/>
+</div>
+<!-- Floating Card -->
+<div class="absolute -bottom-6 -right-2 glass-card p-4 rounded-xl border border-white/50 soft-blue-shadow flex items-center gap-3 animate-bounce">
+<div class="w-10 h-10 rounded-full bg-vibrant-purple flex items-center justify-center text-white">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Croissance</p>
+<p class="text-label-md font-bold text-solutech-deep">+85% Skills</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-16 bg-surface-container-low px-margin-mobile">
+<div class="space-y-2 text-center mb-10">
+<h2 class="text-headline-md font-headline-md text-on-surface">Pourquoi Solutech?</h2>
+<p class="text-body-md text-on-surface-variant">L'excellence pédagogique à portée de main.</p>
+</div>
+<div class="grid gap-4">
+<div class="glass-card p-6 rounded-2xl border border-white soft-blue-shadow">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-2">Certifications Reconnues</h3>
+<p class="text-body-md text-on-surface-variant">Nos diplômes sont valorisés par les plus grandes entreprises du secteur technologique.</p>
+</div>
+<div class="glass-card p-6 rounded-2xl border border-white soft-blue-shadow">
+<div class="w-12 h-12 rounded-xl bg-vibrant-purple/10 flex items-center justify-center text-vibrant-purple mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-2">Mentorat d'Experts</h3>
+<p class="text-body-md text-on-surface-variant">Apprenez directement auprès des leaders de l'industrie avec un suivi personnalisé.</p>
+</div>
+<div class="glass-card p-6 rounded-2xl border border-white soft-blue-shadow">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container/10 flex items-center justify-center text-tertiary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-2">Apprentissage Flexible</h3>
+<p class="text-body-md text-on-surface-variant">Étudiez à votre rythme, n'importe où et n'importe quand sur tous vos appareils.</p>
+</div>
+</div>
+</section>
+<!-- Popular Courses (Bento-styleish for Mobile) -->
+<section class="py-16 px-margin-mobile">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Cours Populaires</h2>
+<p class="text-label-md text-on-surface-variant">Les thématiques les plus demandées en 2024.</p>
+</div>
+<button class="text-primary font-label-md flex items-center gap-1">
+                    Voir tout <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="flex overflow-x-auto gap-4 pb-6 -mx-margin-mobile px-margin-mobile snap-x no-scrollbar">
+<!-- Course Card 1 -->
+<div class="min-w-[280px] snap-start glass-card rounded-2xl border border-outline-variant/20 overflow-hidden soft-blue-shadow">
+<img class="w-full h-40 object-cover" data-alt="Close up photography of a sleek laptop screen showing complex React code with colorful syntax highlighting. The background is a soft-focus modern office with blue and purple ambient lighting. Professional, clean, and inspiring for developers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnkAh-US6AemyiNgDDNdb9s7VuUck1snXrKQKPwC8ROVxzCaDTTxIOc0q72J5B-dt_kWz5C0i1bDJK0SiLCmCCiFzLc3QGeWAzM2VIhSwwQvlY35dYISap1ULYp-DqY3M3Jfcwz3EHhmV8_-Y-UwkoARu30KGK3sf9MHz64RLt8_zpyYkZio6VhxPYTOGFJb6xEglRdWCPT-pZs67t3fAXhcw3k2TYCK3Bj1myQHDZTk_havqPfw9qAg"/>
+<div class="p-5 space-y-3">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[10px] font-bold uppercase">Développement</span>
+<h4 class="font-headline-md text-[18px] leading-tight">Mastering React &amp; Next.js 14</h4>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-300"></div>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-400"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="min-w-[280px] snap-start glass-card rounded-2xl border border-outline-variant/20 overflow-hidden soft-blue-shadow">
+<img class="w-full h-40 object-cover" data-alt="A minimalist workspace featuring a high-resolution monitor displaying a beautiful UI/UX design with vibrant purple gradients. The scene is clean with soft natural lighting and scattered design tools like a tablet and stylus. Elegant, professional, and creative atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYE8otqBaNKF5NFATETK--wLU2sUrILOR_gTWfjiAcZNL-5z3fZGnvUK7Qp_9rM3YlNTnPQKTdwP99MdAgahhfSasSc7G8xvgBW4wbsG_n4FwK6RVscNNh706_8JkKhRlCvy2eAaLHRa9kB2qh9MOS_8I4p4NGeyms_3ApIimhg61t-SW95HqNztdxDpdgJma64No0ZrbXpdiy1hVctl1_ACOz3CkdsVofDCSHGJxXLSbSfP3KvRjF1A"/>
+<div class="p-5 space-y-3">
+<span class="px-3 py-1 rounded-full bg-vibrant-purple/10 text-vibrant-purple text-[10px] font-bold uppercase">Design</span>
+<h4 class="font-headline-md text-[18px] leading-tight">UI/UX Design Specialist</h4>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-300"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="min-w-[280px] snap-start glass-card rounded-2xl border border-outline-variant/20 overflow-hidden soft-blue-shadow">
+<img class="w-full h-40 object-cover" data-alt="Conceptual representation of Artificial Intelligence with glowing neural network lines and data points in a deep blue space. The lighting is tech-focused with purple accents, conveying advanced machine learning and data science themes in a modern artistic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8dwrHkQDM7je0ECi1C0ZR2V820MPgml5wlpiquxpqRnsBm7vBhkgFUhcg8-k0kMD5lzc1L9g3y8JrvucZvRAva6hjVxnSqw-Qeg5toaUC5nCYduqnDOlAujOX6MHXF_bsu0GCfC00OAmomrJPD80H2_9sd3ICCTQgZdwC7tF_WYw9iW8yLJElI-SMHFkN5XzLryiYFmQqmLUJdSsu1wR2XEP4M6qQvCjUc40SqpZTRDjKy4X5uBUXxw"/>
+<div class="p-5 space-y-3">
+<span class="px-3 py-1 rounded-full bg-tertiary-container/10 text-tertiary text-[10px] font-bold uppercase">Data Science</span>
+<h4 class="font-headline-md text-[18px] leading-tight">AI &amp; Machine Learning 101</h4>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-200"></div>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-300"></div>
+<div class="w-7 h-7 rounded-full border-2 border-white bg-slate-400"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Instructor Recruitment Section -->
+<section class="py-16 px-margin-mobile">
+<div class="brand-gradient rounded-3xl p-8 relative overflow-hidden text-white soft-blue-shadow">
+<!-- Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="grid grid-cols-6 h-full w-full">
+<div class="border-r border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-b border-white"></div>
+</div>
+</div>
+<div class="relative z-10 space-y-6">
+<h2 class="text-headline-md font-headline-md">Partagez votre savoir</h2>
+<p class="text-body-md text-white/90">
+                        Rejoignez notre équipe d'instructeurs internationaux et touchez des millions d'apprenants. Nous fournissons les outils et le support.
+                    </p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-label-md">
+<span class="material-symbols-outlined">check_circle</span> Revenus attractifs
+                        </li>
+<li class="flex items-center gap-3 text-label-md">
+<span class="material-symbols-outlined">check_circle</span> Outils de production pro
+                        </li>
+<li class="flex items-center gap-3 text-label-md">
+<span class="material-symbols-outlined">check_circle</span> Communauté mondiale
+                        </li>
+</ul>
+<button class="w-full bg-white text-primary font-label-md py-4 rounded-full shadow-lg active:bg-surface-container transition-colors">
+                        Devenir Formateur
+                    </button>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-16 bg-surface-container-highest px-margin-mobile overflow-hidden">
+<div class="text-center mb-10">
+<h2 class="text-headline-md font-headline-md text-on-surface">Ce qu'ils en disent</h2>
+<div class="flex justify-center gap-1 mt-2">
+<span class="material-symbols-outlined text-vibrant-purple" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-vibrant-purple" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-vibrant-purple" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-vibrant-purple" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-vibrant-purple" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="glass-card p-6 rounded-2xl border border-white soft-blue-shadow relative">
+<span class="material-symbols-outlined absolute top-4 right-4 text-primary/10 text-[48px]">format_quote</span>
+<p class="text-body-md text-on-surface italic leading-relaxed mb-6">
+                        "Grâce à Solutech, j'ai pu passer de serveuse à développeuse junior en seulement 6 mois. Les cours sont d'une clarté incroyable."
+                    </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young professional woman with a bright smile, representing a successful career transition. Soft lighting, neutral background, high-quality professional corporate headshot style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdIYwDlCrALWzGPNV2yxw3-fUVwlxkBWKW1G6I-J8yCnepQQmojZUa6UY0RUdoCywJ82696kfhtmPuNtLttNVMaGLUP9VgKr0S3nu-F35Lsz9bzVtB5lmWGYxOUihhSxixC_hd0M09QYJ0VCIkRH2rzRceQBCBT1JabUwL-xr3SECnmYGn2eA0-b2Hi0vhDBT0ZgXcbj-7uMUeuflma5XNSVJOtBwN2zkiUNLmAq-6eq_F790vX_W7Tw"/>
+</div>
+<div>
+<p class="font-bold text-label-md">Amélie Laurent</p>
+<p class="text-label-sm text-on-surface-variant">Front-end Developer</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl border border-white soft-blue-shadow relative translate-x-4">
+<span class="material-symbols-outlined absolute top-4 right-4 text-vibrant-purple/10 text-[48px]">format_quote</span>
+<p class="text-body-md text-on-surface italic leading-relaxed mb-6">
+                        "La flexibilité de la plateforme m'a permis de me former au management tout en gérant mon entreprise actuelle."
+                    </p>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a mature male entrepreneur, confident expression, modern business attire. The photo has warm, professional lighting and a soft-focus office background, conveying expertise and leadership." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEQ8lnM3bAkOoagX6Ojd4e_7wL0WJSJ355ZR21tPb9YHCTkx3R9-fv8Xl8zNUEMUIiZIoKPYtlr7-7yhsxsI_ivEHQUypuKnrQxUrrvS4Il1FXyMoChTwfuehabLyH1N9C981WOFfNUW5Y5bBYlO0ldC9d3RreAE0ZuJVHlCZxmmP02kTW0yQAFlIgzXMaGVom3rg-ItE-IegRdMXJnYslRTa7ud6X1BEUMlklItjpdS0jnXdMa1EETQ"/>
+</div>
+<div>
+<p class="font-bold text-label-md">Marc-Antoine D.</p>
+<p class="text-label-sm text-on-surface-variant">Entrepreneur</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-16 px-margin-mobile">
+<h2 class="text-headline-md font-headline-md text-on-surface mb-8 text-center">Questions fréquentes</h2>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="accordion-item border-b border-outline-variant/30 pb-4">
+<button class="w-full flex justify-between items-center text-left py-2 active:bg-surface-container-low transition-colors" onclick="toggleAccordion(this)">
+<span class="text-label-md font-bold text-on-surface">Comment s'inscrire au Free Trial?</span>
+<span class="material-symbols-outlined chevron-icon transition-transform">expand_more</span>
+</button>
+<div class="accordion-content">
+<p class="text-body-md text-on-surface-variant pt-2">
+                            Il suffit de cliquer sur le bouton "Free Trial" en haut de la page. Aucune carte bancaire n'est requise pour les 7 premiers jours.
+                        </p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="accordion-item border-b border-outline-variant/30 pb-4">
+<button class="w-full flex justify-between items-center text-left py-2 active:bg-surface-container-low transition-colors" onclick="toggleAccordion(this)">
+<span class="text-label-md font-bold text-on-surface">Les cours sont-ils certifiants?</span>
+<span class="material-symbols-outlined chevron-icon transition-transform">expand_more</span>
+</button>
+<div class="accordion-content">
+<p class="text-body-md text-on-surface-variant pt-2">
+                            Oui, chaque parcours complété vous donne droit à une certification officielle Solutech, partageable sur votre profil LinkedIn.
+                        </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="accordion-item border-b border-outline-variant/30 pb-4">
+<button class="w-full flex justify-between items-center text-left py-2 active:bg-surface-container-low transition-colors" onclick="toggleAccordion(this)">
+<span class="text-label-md font-bold text-on-surface">Y a-t-il un support technique?</span>
+<span class="material-symbols-outlined chevron-icon transition-transform">expand_more</span>
+</button>
+<div class="accordion-content">
+<p class="text-body-md text-on-surface-variant pt-2">
+                            Notre équipe support est disponible 24/7 via le chat intégré pour répondre à toutes vos questions techniques ou pédagogiques.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-16 px-margin-mobile text-center space-y-6">
+<h2 class="text-headline-md font-headline-md">Prêt à transformer votre avenir?</h2>
+<p class="text-body-md text-on-surface-variant">Rejoignez des milliers d'étudiants dès aujourd'hui.</p>
+<button class="w-full brand-gradient text-white font-label-md py-4 rounded-full shadow-lg active:scale-95 transition-transform">
+                Commencer gratuitement
+            </button>
+</section>
+</main>
+<!-- Footer (Mobile Optimized) -->
+<footer class="bg-surface-container-lowest py-12 px-margin-mobile border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto flex flex-col items-center gap-8">
+<span class="text-headline-md font-headline-md font-bold text-solutech-deep">Solutech</span>
+<nav class="flex flex-wrap justify-center gap-x-6 gap-y-4">
+<a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Help Center</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a>
+</nav>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">share</span>
+</div>
+</div>
+<p class="text-label-sm text-on-surface-variant text-center opacity-70">
+                © 2024 Solutech E-Learning. Empowering lifelong learners.
+            </p>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Floating Mobile Design) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-[400px] z-[100] md:hidden">
+<nav class="bg-surface/80 backdrop-blur-2xl rounded-full px-6 py-3 border border-white/20 soft-blue-shadow flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 active-tab" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Cours</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Explorer</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profil</span>
+</a>
+</nav>
+</div>
+<script>
+        function toggleAccordion(button) {
+            const item = button.parentElement;
+            const isOpen = item.classList.contains('accordion-open');
+            
+            // Close all others
+            document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('accordion-open'));
+            
+            if (!isOpen) {
+                item.classList.add('accordion-open');
+            }
+        }
+
+        // Micro-interaction for buttons
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('touchstart', () => {
+                btn.style.opacity = '0.7';
+            });
+            btn.addEventListener('touchend', () => {
+                btn.style.opacity = '1';
+            });
+        });
+    </script>
+</body></html>
